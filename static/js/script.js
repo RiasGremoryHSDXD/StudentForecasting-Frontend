@@ -1,5 +1,5 @@
-// Configure your backend URL here when deploying to Vercel (e.g., 'https://your-backend-app.vercel.app')
-const BACKEND_URL = ''; // Leave empty for local development
+// Backend API URL (Vercel deployment)
+const BACKEND_URL = 'https://student-forecasting-backend.vercel.app';
 
 document.addEventListener('DOMContentLoaded', () => {
     const form = document.getElementById('prediction-form');
